@@ -1,0 +1,61 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --green-900: #0d3320;
+  --green-700: #1a6b3a;
+  --green-500: #2da05a;
+  --green-300: #6dd49a;
+  --green-100: #d4f5e3;
+  --amber-400: #f5c842;
+  --amber-300: #fad96a;
+  --white: #ffffff;
+  --off-white: #f7faf8;
+  --gray-100: #eef2f0;
+  --gray-400: #8fa49a;
+  --gray-700: #3d534a;
+  --text-dark: #0d1f18;
+  --font-display: 'Sora', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --shadow-card: 0 4px 24px rgba(13, 51, 32, 0.10);
+  --shadow-hover: 0 8px 32px rgba(13, 51, 32, 0.18);
+  --transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--off-white);
+  color: var(--text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: var(--font-body);
+}
+
+ul {
+  list-style: none;
+}
